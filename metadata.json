@@ -1,0 +1,11 @@
+{
+  "name": "Gemini AI Smart TV",
+  "description": "An interactive TV experience featuring a custom remote control that switches through channels curated by Gemini AI using real-time TMDB movie data.",
+  "version": "2.0.0",
+  "author": "Aakash Kumar",
+  "framework": "React + Vite + TypeScript",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
